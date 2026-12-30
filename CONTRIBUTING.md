@@ -35,3 +35,8 @@ If there's something in the text that's very small and should be updated quickly
 ## Issues or Suggested Changes
 
 Please report any issues or suggestions to the GitHub Issues of the main repository.
+
+## News Items
+
+Please submit any suggested news items to the GitHub Issues of the main repository.
+This should be USLUA news, not news about particle physics generally, which should be circulated on the [mailing list](https://groups-portal.web.cern.ch/group/uslua-general/details).
