@@ -1,6 +1,7 @@
 # Joining USLUA
 
 You can join USLUA by subscribing to the `uslua-general` [group](https://groups-portal.web.cern.ch/group/uslua-general/details) on the CERN Groups [Portal](https://groups-portal.web.cern.ch/) (CERN account required).  This will put you on the USLUA mailing list.
+(You can exit USLUA by unsubscribing from the `uslua-general` [group](https://groups-portal.web.cern.ch/group/uslua-general/details).)
 
 Membership is free and open to all US LHC Users. By joining the USLUA mailing list, you will receive important announcements about USLUA activities, including the Summer Party, Annual Meeting, DC Trip, and elections for the Executive Committee, as well as news and other timely information relevant to the community.
 
